@@ -1,0 +1,18 @@
+.stat-card {
+    -fx-background-color: -color-bg-subtle;
+    -fx-background-radius: 14;
+    -fx-padding: 14 18 14 18;
+}
+.stat-value {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-accent-fg;
+}
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 14 0 2 0;
+}
+.diagram-pane {
+    -fx-background-color: white;
+}
